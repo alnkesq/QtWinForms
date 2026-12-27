@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 
 namespace System.Windows.Forms
 {
-    public class Control : Component, IWin32Window, IDisposable, IComponent, ISupportInitialize, ISynchronizeInvoke
+    public class Control : Component, IWin32Window, IDisposable, IComponent, ISupportInitialize, ISynchronizeInvoke, ISupportSuspendPainting
     {
 
         internal IntPtr QtHandle;
@@ -883,5 +883,9 @@ namespace System.Windows.Forms
         }
 
         internal bool DoubleBuffered { get; set; }
+
+        public void BeginSuspendPainting() { }
+
+        public void EndSuspendPainting() { }
     }
 }
