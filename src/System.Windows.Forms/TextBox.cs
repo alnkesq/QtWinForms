@@ -131,5 +131,6 @@ namespace System.Windows.Forms
         [Obsolete(NotImplementedWarning)] public int SelectionLength { get; set; }
         [Obsolete(NotImplementedWarning)] public int TextLength { get; set; }
         [Obsolete(NotImplementedWarning)] public bool AcceptsReturn { get; set; }
+        [Obsolete(NotImplementedWarning)] public bool AcceptsTab { get; set; }
     }
 }
