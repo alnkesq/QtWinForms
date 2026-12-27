@@ -6,12 +6,12 @@ namespace System.Windows.Forms
 {
     public class TreeView : Control, ITreeNodeOrTreeView
     {
-        private readonly TreeNode.TreeNodeCollection _nodes;
+        private readonly TreeNodeCollection _nodes;
         private TreeNode? _selectedNode;
 
         public TreeView()
         {
-            _nodes = new TreeNode.TreeNodeCollection(this);
+            _nodes = new TreeNodeCollection(this);
         }
 
         protected override Size DefaultSize => new(121, 97);
@@ -92,7 +92,7 @@ namespace System.Windows.Forms
         [Obsolete(NotImplementedWarning)] public int ImageIndex { get; set; } = -1;
         [Obsolete(NotImplementedWarning)] public int SelectedImageIndex { get; set; } = -1;
 
-        public TreeNode.TreeNodeCollection Nodes => _nodes;
+        public TreeNodeCollection Nodes => _nodes;
 
         public TreeNode? SelectedNode
         {
@@ -129,7 +129,7 @@ namespace System.Windows.Forms
             return FindNodeByNativeItemRecursive(_nodes, nativeItem);
         }
 
-        private TreeNode? FindNodeByNativeItemRecursive(TreeNode.TreeNodeCollection nodes, IntPtr nativeItem)
+        private TreeNode? FindNodeByNativeItemRecursive(TreeNodeCollection nodes, IntPtr nativeItem)
         {
             foreach (TreeNode node in nodes)
             {
