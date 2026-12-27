@@ -6,6 +6,8 @@ namespace System.Windows.Forms
 {
     public class ToolStripMenuItem : ToolStripDropDownItem
     {
+        public ToolStripMenuItem() { }
+        public ToolStripMenuItem(string text) => new ToolStripMenuItem { Text = text };
         private bool _hasChildren = false;
 
         protected override Size DefaultSize => new Size(32, 19);
