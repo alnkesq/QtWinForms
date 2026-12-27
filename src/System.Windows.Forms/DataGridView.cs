@@ -179,6 +179,7 @@ namespace System.Windows.Forms
         }
 
         public int ColumnCount => Columns.Count;
+        [Obsolete(NotImplementedWarning)] public bool EnableHeadersVisualStyles { get; set; }
         [Obsolete(NotImplementedWarning)] public bool AllowUserToAddRows { get; set; }
         [Obsolete(NotImplementedWarning)] public bool AllowUserToDeleteRows { get; set; }
         [Obsolete(NotImplementedWarning)] public Color BackgroundColor { get; set; }
@@ -190,6 +191,9 @@ namespace System.Windows.Forms
         [Obsolete(NotImplementedWarning)] public bool StandardTab { get; set; }
         [Obsolete(NotImplementedWarning)] public int RowHeadersWidth { get; set; }
         [Obsolete(NotImplementedWarning)] public DataGridViewColumnHeadersHeightSizeMode ColumnHeadersHeightSizeMode { get; set; }
+        [Obsolete(NotImplementedWarning)] public DataGridViewAutoSizeColumnsMode AutoSizeColumnsMode { get; set; }
+        [Obsolete(NotImplementedWarning)] public DataGridViewAutoSizeRowsMode AutoSizeRowsMode { get; set; }
+
 
         public DataGridViewSelectionMode SelectionMode
         {

@@ -14,6 +14,13 @@ namespace System.Windows.Forms
 
         public int Count => _columns.Count;
 
+        public void AddRange(IEnumerable<DataGridViewColumn> cols)
+        {
+            foreach (var col in cols)
+            {
+                Add(col);
+            }
+        }
         public void Add(DataGridViewColumn col)
         {
             col._owner = _owner;
